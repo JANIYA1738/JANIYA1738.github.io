@@ -31,7 +31,7 @@
     <div class="box">?</div>
 
     <script>
-      (function () {
+      (function ()  {
         "use strict";
         /* global jQuery */
 
@@ -69,10 +69,10 @@
         //////////////////////////////////////////////////////////////////
 
         // TODO 2 - Variable declarations
+         var positionX = 0;
 
 
-
-
+ 
 
         /**
          * This Function will be called 20 times/second.
@@ -80,8 +80,8 @@
          * If the box drifts off the screen, turn it around!
          */
         function update() {
-
-        
+          moveBoxTo (positionX)
+        positionX += 10;
 
           
         }
@@ -94,7 +94,9 @@
          * - move the box to the left side of the screen.
          */
         function handleBoxClick() {
-
+positionX = 0;
+var points = 1;
+changeBoxText(0)
 
 
 

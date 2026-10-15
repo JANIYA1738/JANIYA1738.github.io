@@ -31,11 +31,11 @@ $(function () {
 
 
     // TODO 2 - Create Platforms
-createPlatform(700,400,95,30,"blue")
-    createPlatform(390,250,80,15,"purple")
-  createPlatform(1000,120,100,10,"black")
+createPlatform(600,490,95,30,"blue")
+    createPlatform(300,498,80,15,"purple")
+  createPlatform(895,490,100,10,"black")
 createPlatform(1210,560,150,45,"green")
-createPlatform(200,575,155,36,"red")
+createPlatform(500,695,155,36,"red")
 
 
 
